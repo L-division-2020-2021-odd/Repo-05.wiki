@@ -43,7 +43,7 @@ A school in Hubballi wishes to set up a musical instruments room. To build craze
 |6|The material of dholak should be cheap and durable|
 |7|The machine should play with help of sticks|
 
-### Problem definition 1.1
+### 1.1 PROBLEM DEFINITION 
 Design a semi-portable  musical bot playing dholak with sticks which can be controlled with the help of remote and work on Battery. The tunes can be adjusted with the help of remote and buttons and must be safe for kids. The material of the dholak should be cheap and durable. 
 
 ## 1.4 IDENTIFYING CONSTRAINTS
@@ -56,11 +56,11 @@ Design a semi-portable  musical bot playing dholak with sticks which can be cont
 |5|The battery should have less cost and use maximum 3 batteries in the machine|
 |6|The weight of machine should not exceed 3kg |
 
-### PROBLEM DEFINITION 1.2
+### 1.2 PROBLEM DEFINITION
 Design a semi-portable  musical bot playing dholak with sticks which can be controlled with the help of remote and work on electric supply .The tunes can be adjusted with the help of remote and buttons and must be safe for kids . The material of the dholak should be cheap and durable. The budget to build the machine should not exceed 5000 rupees .The dimension of machine should not exceed 2ft x 2ft x 2ft.The machine should play atleast three tunes and play upto 30mins before getting disconnected automatically. The battery should cost less and use maximum 3 batteries in the machine. The weight of machine should not exceed 3kg .
 
 
-## 1.5 Establish functions 
+## 1.5 ESTABLISH FUNCTIONS 
 |Sl.NO|	FUNCTIONS|
 |-----|----------|
 |1|The machine must display the time limit to play music to be chosen by user|
@@ -70,7 +70,7 @@ Design a semi-portable  musical bot playing dholak with sticks which can be cont
 
 
 
-### 1.3 Problem definition 
+### 1.3 PROBLEM DEFINITION 
 Design a semi-portable  musical bot playing dholak with sticks which can be controlled with the help of remote and work on electric supply .The tunes can be adjusted with the help of remote and buttons and must be safe for kids . The material of the dholak should be cheap and durable. The budget to build the machine should not exceed 5000 rupees .The dimension of machine should not exceed 2ft x 2ft x 2ft.The machine should play atleast three tunes and play upto 30mins before getting disconnected automatically. The battery should cost less and use maximum 3 batteries in the machine. The weight of machine should not exceed 3kg .The machine must display the time limit to play music and carry the dholak and must alert us before switching off automatically . It must alert before the battery drains out and remind to replace with a new one.
 
 
