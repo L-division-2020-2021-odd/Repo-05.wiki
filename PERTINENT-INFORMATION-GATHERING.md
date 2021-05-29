@@ -39,5 +39,6 @@ Musical bots follows a few necessary steps to make the machine perform in the mo
 
 
 # DHOLAK PLAYING BOT
+![](https://lh3.googleusercontent.com/proxy/jmHdRAeEWOHOO4pAm38xGfHHM_-uVwmGtfD45KKGQ8mRPPCuvGkd9BiapXX0dHc9jlqW7tusqBu6czavRGzveLho4dPkVvu9yRsKhv0vc4p9uC8)
 
 
