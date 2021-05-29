@@ -9,3 +9,12 @@ Musical bots follows a few necessary steps to make the machine perform in the mo
 4.	Execute: In this state, the system starts playing the music that has been asked by the user.
 5.	Stop : Music stops with alert.
 
+
+
+
+|SI.no|	Components|Electrical/ Mechanical|images|
+|-----|-----------|----------------------|------|
+|1|Small springs|Mechanical||
+|2|Arduino Nano R3|Electrical||
+|3|Arduino UNO	|Electrical||
+|4|A small PC Board|Electrical||
