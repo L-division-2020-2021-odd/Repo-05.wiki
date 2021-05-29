@@ -9,4 +9,3 @@ Musical bots follows a few necessary steps to make the machine perform in the mo
 4.	Execute: In this state, the system starts playing the music that has been asked by the user.
 5.	Stop : Music stops with alert.
 
-
