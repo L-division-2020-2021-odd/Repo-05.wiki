@@ -12,9 +12,32 @@ Musical bots follows a few necessary steps to make the machine perform in the mo
 
 
 
+![](https://tse2.mm.bing.net/th?id=OIP.tmAHgy_MrV4ISHYV03W4lwHaE7&pid=Api&P=0&w=250&h=300)
+
+  ![](https://tse3.mm.bing.net/th?id=OIP.vLS05lklmIF5IeGB-MPrxgHaHa&pid=Api&P=0&w=150&h=150)
+
+![](https://tse1.mm.bing.net/th?id=OIP.fx7qMxglFAs29VveqX0zNAHaF3&pid=Api&P=0&w=212&h=169)
+
+![](https://tse3.mm.bing.net/th?id=OIP.vLS05lklmIF5IeGB-MPrxgHaHa&pid=Api&P=0&w=150&h=150)
+
+![](https://tse2.mm.bing.net/th?id=OIP.0rDHrnyTZ8HG4vXxZ9HFRQHaG3&pid=Api&P=0&w=173&h=161)
+
+# SUBCOMPONENTS AND COMPONENTS
 |SI.no|	Components|Electrical/ Mechanical|images|
 |-----|-----------|----------------------|------|
-|1|Small springs|Mechanical||
-|2|Arduino Nano R3|Electrical||
-|3|Arduino UNO	|Electrical||
-|4|A small PC Board|Electrical||
+|1|Small springs|Mechanical|![](https://tse2.mm.bing.net/th?id=OIP.EPSb3dxdU41eNMlOpB9kkAHaEy&pid=Api&P=0&w=258&h=167)|
+|2|Arduino Nano R3|Electrical|![](https://tse1.mm.bing.net/th?id=OIP.bWhcA7bjK3MDCkLuPTUmKQHaF-&pid=Api&P=0&w=192&h=156)|
+|3|Arduino UNO	|Electrical|![](https://tse1.mm.bing.net/th?id=OIP.jhaXndaDdQWOsLLtSHb1zQHaEI&pid=Api&P=0&w=299&h=168)|
+|4|A small PC Board|Electrical|![](https://tse4.mm.bing.net/th?id=OIP.p5EdiVF16C1G4fXyD8i33gHaFT&pid=Api&P=0&w=230&h=166)|
+|5|12V Solenoids|Electrical|![](https://tse2.mm.bing.net/th?id=OIP.rT_fFIBno9oCSWNM4-G5FQHaHa&pid=Api&P=0&w=300&h=300)|	 
+|6|20K Ohm potentiometers|Electrical|![](https://tse3.mm.bing.net/th?id=OIP.V7QiPMLhrJj-qv91PD1YMAHaHa&pid=Api&P=0&w=300&h=300)|	 
+|7|NPN Transistors for switching applications|Electrical|![](https://tse1.mm.bing.net/th?id=OIP.Zz-ZoDZHktMPe0eg8y2l9gAAAA&pid=Api&P=0&w=300&h=300)|	 
+|8|741 Op Amp Integrated Circuits|Electrical|![](https://tse1.mm.bing.net/th?id=OIP.X-11veI4RPrKUB60de-MkAHaHa&pid=Api&P=0&w=300&h=300)|	 
+|9|Ohm Resistors|Electrical|![](https://tse1.mm.bing.net/th?id=OIP.45ez25avdHYvKmneel3c6wHaHa&pid=Api&P=0&w=300&h=300)|	 
+|10|Solder less Breadboard|Electrical|![](https://tse3.mm.bing.net/th?id=OIP.JtF-eGDqjX9iMsKuzoep1gHaHa&pid=Api&P=0&w=300&h=300)|	 
+|12|CDS cells|Electrical|![](https://tse2.mm.bing.net/th?id=OIP.4C8LSusgIZ4KXiDJsfcEdQHaFj&pid=Api&P=0&w=212&h=160)|	 
+
+
+# DHOLAK PLAYING BOT
+
+
