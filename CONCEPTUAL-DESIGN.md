@@ -1,4 +1,4 @@
-# Establishing Functions
+# 3.1 Establishing Functions
 ## List of all identified functions
 
 |Sl.No|Functions from User Perspective|Functions from Designer perspective|
@@ -20,10 +20,20 @@
 |15||Start music|
 
 
-##  Function Tree 
+# 3.2 Function Tree 
+
+# 3.3Function Clustering
+# 3.4 Sub-System Identified
+|SL.No|	Subsystem|
+|-----|----------|
+|1|Handling unit|
+|2|Indicating unit|
+|3|Interactive unit|
+|4|Casing|
 
 
-## Morphological Chart					
+
+# 3.5 Morphological Chart					
 |Sl.No|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |-----|------------|-------|-------|-------|-------|
 |1|Hold sticks|Popsicle stick arm ![](https://tse4.mm.bing.net/th?id=OIP.Iaw0k0DgbNdgGOJdwx7HmgHaFj&pid=Api&P=0&w=227&h=171)|robotic arm![](https://tse1.mm.bing.net/th?id=OIP.4sCCaCetswpzSexFVUKtMQHaHa&pid=Api&P=0&w=300&h=300) |inserted sticks ![](https://tse2.mm.bing.net/th?id=OIP.tdddFKMeMLaelrrufVjUqAHaEK&pid=Api&P=0&w=287&h=162)|Robotic Clamp![](https://tse2.mm.bing.net/th?id=OIP.Vlw3irHOTNpLq1D7rcAILQAAAA&pid=Api&P=0&w=150&h=150)|
