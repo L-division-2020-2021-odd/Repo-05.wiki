@@ -2,7 +2,7 @@
 # SUB SYSTEM WISE FLOW CHART
 
 ## Interactive unit
-![](https://github.com/L-division-2020-2021-odd/Repo-05/blob/main/flow_chart.png)
+![](https://github.com/L-division-2020-2021-odd/Repo-05/blob/main/flow_char33.png)
 ## Indicative Unit
 ![](https://github.com/L-division-2020-2021-odd/Repo-05/blob/main/indicating%20unit.png)
 # SUB SYSTEM WISE CIRCUIT DIAGRAM
