@@ -39,12 +39,12 @@ A school in Hubballi wishes to set up a musical instruments room. To build craze
 |2|Machine should be remotely controlled |
 |3|Machine should be safe for kids |
 |4|The machine should be battery operated |
-|5|The material of dholak should be inexpensive|
+|5|The material of dholak and the battery should be inexpensive|
 |6|It should be easy to maintain and must have more aesthetic value|
 |7|use standard parts which are easily available|
 
 ### 1.1 PROBLEM DEFINITION 
-Design a semi-portable  musical bot playing dholak which should be controlled. The machine should be battery operated and must be safe for kids. The material of the dholak should be inexpensive. It should be easy to maintain and must have more aesthetic value.use standard parts which are easily available
+Design a semi-portable musical bot playing dholak which should be controlled. The machine should be battery operated and must be safe for kids. The material of the dholak and the battery used should be inexpensive. It should be easy to maintain and must have more aesthetic value. use standard parts which are easily available.
 
 ## 1.4 IDENTIFYING CONSTRAINTS
 |Sl.NO|	CONSTRAINTS|
@@ -53,11 +53,11 @@ Design a semi-portable  musical bot playing dholak which should be controlled. T
 |2|The dimension of machine should not exceed 2ft X 2ft X 2ft|
 |3|The minimum number of tunes must be three |
 |4|The bot must  play upto 30mins before getting disconnected automatically |
-|5|The battery should have less cost and use maximum 3 batteries in the machine|
-|6|The weight of machine should not exceed 3kg |
+|5|The weight of machine should not exceed 3kg |
 
 ### 1.2 PROBLEM DEFINITION
-Design a semi-portable  musical bot playing dholak which should be controlled. The machine should be battery operated and must be safe for kids. The material of the dholak should be inexpensive.It should be easy to maintain and must have more aesthetic value. use standard parts which are easily available. The budget to build the machine should not exceed 5000 rupees .The dimension of machine should not exceed 2ft x 2ft x 2ft.The machine should play atleast three tunes and play upto 30mins before getting disconnected automatically. The battery should cost less and use maximum 3 batteries in the machine. The weight of machine should not exceed 3kg .
+Design a semi-portable musical bot playing dholak which should be controlled. The machine should be battery operated and must be safe for kids. The material of the dholak and the battery should be inexpensive. It should be easy to maintain and must have more aesthetic value. use standard parts which are easily available. The budget to build the machine should not exceed 5000 rupees .The dimension of machine should not exceed 2ft x 2ft x 2ft.The machine should play atleast three tunes and play upto 30mins before getting disconnected automatically. The weight of machine should not exceed 3kg .
+
 
 
 ## 1.5 ESTABLISH FUNCTIONS 
@@ -70,7 +70,8 @@ Design a semi-portable  musical bot playing dholak which should be controlled. T
 
 
 ### 1.3 PROBLEM DEFINITION 
-Design a semi-portable  musical bot playing dholak which should be controlled. The machine should be battery operated and must be safe for kids. The material of the dholak should be inexpensive. It should be easy to maintain and must have more aesthetic value. use standard parts which are easily available. The budget to build the machine should not exceed 5000 rupees .The dimension of machine should not exceed 2ft x 2ft x 2ft.The machine should play atleast three tunes and play upto 30mins before getting disconnected automatically. The battery should cost less and use maximum 3 batteries in the machine. The weight of machine should not exceed 3kg .The machine must alert us before switching off automatically . It must alert before the battery drains out and remind to replace with a new one.
+Design a semi-portable musical bot playing dholak which should be controlled. The machine should be battery operated and must be safe for kids. The material of the dholak and the battery should be inexpensive. It should be easy to maintain and must have more aesthetic value. use standard parts which are easily available. The budget to build the machine should not exceed 5000 rupees .The dimension of machine should not exceed 2ft x 2ft x 2ft.The machine should play atleast three tunes and play upto 30mins before getting disconnected automatically. The weight of machine should not exceed 3kg .The machine must alert us before switching off automatically. It must alert before the battery drains out and remind to replace with a new one.
+
 
 
 		
