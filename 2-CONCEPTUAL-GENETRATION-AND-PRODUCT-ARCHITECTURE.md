@@ -1,4 +1,4 @@
-# 4.1 Establishing Functions
+# 2.1 Establishing Functions
 ## List of all identified functions
 
 |Sl.No|Functions from User Perspective|Functions from Designer perspective|
@@ -17,13 +17,13 @@
 |12||Start music|
 
 
-# 4.2 Function Tree 
+# 2.2 Function Tree 
 ![](https://github.com/L-division-2020-2021-odd/Repo-05/blob/main/FT111.png)
 
 
 
 
-# 4.3 Morphological Chart					
+# 2.3 Morphological Chart					
 |Sl.No|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |-----|------------|-------|-------|-------|-------|
 |1|Hold sticks|Three finger gripper ![](https://wevolver-project-images.s3.amazonaws.com/0.s85a8bfsg5gdownload.jpg)|robotic arm![](https://tse1.mm.bing.net/th?id=OIP.4sCCaCetswpzSexFVUKtMQHaHa&pid=Api&P=0&w=300&h=300) |inserted sticks ![](https://tse2.mm.bing.net/th?id=OIP.tdddFKMeMLaelrrufVjUqAHaEK&pid=Api&P=0&w=287&h=162)|Robotic Clamp![](https://tse2.mm.bing.net/th?id=OIP.Vlw3irHOTNpLq1D7rcAILQAAAA&pid=Api&P=0&w=150&h=150)|
@@ -36,14 +36,14 @@
 |8|Recieving commands|IR sensor![](https://tse1.mm.bing.net/th?id=OIP.G3qCw2Slbu7i8M1tYclHfgHaHa&pid=Api&P=0&w=300&h=300)|Bluetooth sensors![](https://tse2.explicit.bing.net/th?id=OIP.kbPmSQ0PXA5eguHrfi01TQHaE7&pid=Api&P=0&w=237&h=159)|Ultrasonic sensor![](https://tse4.mm.bing.net/th?id=OIP.Q__YGuuAh29-MMDYE-PkbwHaHa&pid=Api&P=0&w=300&h=300)|sound sensor![](https://tse4.mm.bing.net/th?id=OIP.vVZTkTH4xQ-IkZQ-2L076wHaHa&pid=Api&P=0&w=300&h=300)|
 					
 						
-# 4.6 Concept Generation	
-## 4.6.1 Concept 1
+# 2.4 Concept Generation	
+## 2.4.1 Concept 1
 ![](https://github.com/L-division-2020-2021-odd/Repo-05/blob/main/concept1.jpg)
-## 4.6.2 Concept 2
+##2.4.2 Concept 2
 ![](https://github.com/L-division-2020-2021-odd/Repo-05/blob/main/Concept02%5B1%5D.jpg)
-## 4.6.3 Concept 3
+## 2.4.3 Concept 3
 ![](https://github.com/L-division-2020-2021-odd/Repo-05/blob/main/conceptfinal.jpeg)
-## 4.6.4 Concept 4
+## 2.4.4 Concept 4
 ![](https://github.com/L-division-2020-2021-odd/Repo-05/blob/main/Concept04%5B1%5D.jpg)					
 					
 		
