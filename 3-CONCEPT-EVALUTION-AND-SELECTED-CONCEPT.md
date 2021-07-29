@@ -1,4 +1,4 @@
-# 5.1Weights of Objectives
+# 3.1Weights of Objectives
 |Sl.No|Objectives|Weights|
 |-----|----------|-------|
 |1|Safety|9|
@@ -9,7 +9,7 @@
 |6|Aesthetics|5|
 |7|Maintenance|8|
 
-# 5.2Pugh Chart for the 4 alternative design shown in figure
+# 3.2Pugh Chart for the 4 alternative design shown in figure
 |Sl.no|Design Objective |Weights|Design 1|Design 2|Design 3|Design 4|
 |-----|-----------------|-------|--------|--------|--------|--------|
 |1|Safety|9|0|0|0|Datum|
@@ -24,7 +24,7 @@
 |Total|||-7|-2|2|0|
 
 
-# 5.3 Justification for the scores given
+# 3.3 Justification for the scores given
 |Design number|Objective|Score allocated|Justification|
 |-------------|---------|---------------|-------------|
 |1|Safety|0|Causes no harm to people of any age|
@@ -57,6 +57,6 @@
 ||Maintenance|Datum|--|
 
 
-# 5.4 Selected Concept Design
+# 3.4 Selected Concept Design
 Concept 3
 ![](https://github.com/L-division-2020-2021-odd/Repo-05/blob/main/conceptfinal.jpeg)
