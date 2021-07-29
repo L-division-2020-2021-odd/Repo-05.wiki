@@ -44,6 +44,17 @@
 ## 2.4.3 Concept 3
 ![](https://github.com/L-division-2020-2021-odd/Repo-05/blob/main/conceptfinal.jpeg)
 ## 2.4.4 Concept 4
-![](https://github.com/L-division-2020-2021-odd/Repo-05/blob/main/Concept04%5B1%5D.jpg)					
+![](https://github.com/L-division-2020-2021-odd/Repo-05/blob/main/Concept04%5B1%5D.jpg)		
+
+# 2.5Product Architecture
+## 2.5.1 Functional Clustering
+![](https://github.com/L-division-2020-2021-odd/Repo-05/blob/main/FC111.png)
+##  2.5.2 Sub-System Identified
+|SL.No|	Subsystem|
+|-----|----------|
+|1|Handling unit|
+|2|Indicating unit|
+|3|Interactive unit|
+|4|Casing|			
 					
 		
